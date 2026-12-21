@@ -1,13 +1,13 @@
 {
- "built_at_utc": "2026-12-21T19:05:28Z",
- "size_bytes": 47337472,
+ "built_at_utc": "2026-12-21T19:35:27Z",
+ "size_bytes": 47353856,
  "first_capture_local": "2026-10-18 22:35",
- "last_capture_local": "2026-12-21 14:05",
+ "last_capture_local": "2026-12-21 14:35",
  "tables": {
-  "curve_realtime": 3100,
+  "curve_realtime": 3101,
   "curve_daily": 2784,
-  "snapshots": 2999,
-  "demand_by_company": 56981,
+  "snapshots": 3000,
+  "demand_by_company": 57000,
   "plants_realtime": 708,
   "plants_daily": 691,
   "plants_daily_best": 795,
@@ -20,8 +20,8 @@
   "monthly_asof": 1041,
   "annual_asof": 275,
   "daily_inferred": 1292,
-  "observations": 176878,
-  "captures": 2999
+  "observations": 176928,
+  "captures": 3000
  },
  "views": [
   "v_curve_best",
@@ -31,7 +31,7 @@
   "v_plant_monthly"
  ],
  "revisions": {
-  "realtime_values": 21700,
+  "realtime_values": 21707,
   "revised_values": 3,
   "max_abs_change_mw": 2.2
  }
