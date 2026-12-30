@@ -1,7 +1,7 @@
 {
- "scraped_at_utc": "2026-12-30T14:05:26Z",
- "scraped_at_local": "2026-12-30 09:05",
- "page_last_modified": "Wed, 30 Dec 2026 14:01:34 GMT",
+ "scraped_at_utc": "2026-12-30T14:35:47Z",
+ "scraped_at_local": "2026-12-30 09:35",
+ "page_last_modified": "Wed, 30 Dec 2026 14:31:35 GMT",
  "source": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
  "tabs": {
   "realtime": {
@@ -9,26 +9,27 @@
    "date": "2026-12-30",
    "unit": "MWh",
    "kpis": {
-    "produccion_total": 36372.0,
-    "exportacion": 44.0,
+    "produccion_total": 38574.0,
+    "exportacion": 56.0,
     "importacion": 52.0,
-    "hidraulica": 24157.0,
-    "termica": 11917.0,
-    "no_convencional": 149.0
+    "hidraulica": 25708.0,
+    "termica": 12554.0,
+    "no_convencional": 161.0
    },
    "plants": {
-    "Coca Codo": 8273.0,
-    "Minas San Francisco": 1704.0,
-    "Delsitanisagua": 1670.0,
-    "Paute": 1157.0,
-    "San Francisco": 832.0,
-    "Sopladora": 632.0,
-    "Agoyán": 593.0
+    "Coca Codo": 8834.0,
+    "Minas San Francisco": 1794.0,
+    "Delsitanisagua": 1758.0,
+    "Paute": 1251.0,
+    "San Francisco": 885.0,
+    "Sopladora": 685.0,
+    "Agoyán": 630.0,
+    "Mazar": 57.0
    },
    "other_generation": {
-    "Térmica": 10758.0,
-    "Gas Natural": 1159.0,
-    "Renovable": 149.0
+    "Térmica": 11326.0,
+    "Gas Natural": 1228.0,
+    "Renovable": 161.0
    },
    "curve": {
     "times": [
@@ -102,7 +103,7 @@
       2457.168,
       2684.391,
       2898.698,
-      null,
+      3080.103,
       null,
       null,
       null,
@@ -152,7 +153,7 @@
       20.873,
       23.292,
       23.33,
-      null,
+      24.201,
       null,
       null,
       null,
@@ -202,7 +203,7 @@
       0.0,
       6.875,
       0.0,
-      null,
+      0.0,
       null,
       null,
       null,
@@ -252,7 +253,7 @@
       1289.855,
       1283.636,
       1292.582,
-      null,
+      1273.985,
       null,
       null,
       null,
@@ -302,7 +303,7 @@
       2.32,
       0.0,
       13.492,
-      null,
+      22.15,
       null,
       null,
       null,
@@ -352,7 +353,7 @@
       3770.216,
       3998.194,
       4228.102,
-      null,
+      4400.438,
       null,
       null,
       null,
@@ -402,7 +403,7 @@
       3767.896,
       3998.194,
       4214.61,
-      null,
+      4378.288,
       null,
       null,
       null,
@@ -437,10 +438,10 @@
    "companies": {},
    "pie": {
     "importacion": 51.839996,
-    "hidraulica": 24156.928345,
-    "termica": 11917.317932,
-    "no_convencional": 149.078729,
-    "exportacion": 44.476997
+    "hidraulica": 25708.054688,
+    "termica": 12554.310364,
+    "no_convencional": 161.179041,
+    "exportacion": 55.551996
    },
    "note": null
   },
@@ -449,38 +450,38 @@
    "date": "2026-12-30",
    "unit": "MW",
    "kpis": {
-    "demanda_total": 4036.0,
-    "demanda_anterior": 3831.0,
-    "demanda_cnel": 2815.0,
-    "demanda_empresas": 1222.0
+    "demanda_total": 4211.0,
+    "demanda_anterior": 4037.0,
+    "demanda_cnel": 2962.0,
+    "demanda_empresas": 1249.0
    },
    "plants": {},
    "other_generation": {},
    "curve": null,
    "companies": {
-    "CNEL BOLÍVAR": 14.625,
-    "E.E. AZOGUES": 15.966,
-    "E.E. RIOBAMBA": 51.573,
-    "CNEL SANTA ELENA": 55.679,
-    "E.E. REGIONAL SUR": 69.733,
-    "CNEL LOS RÍOS": 85.054,
-    "CNEL SUCUMBÍOS": 91.062,
-    "E.E. AMBATO": 94.103,
-    "EMELNORTE": 100.196,
-    "CNEL ESMERALDAS": 102.665,
-    "ELEPCO": 122.706,
-    "CNEL SANTO DOMINGO": 143.83,
-    "E.E. CENTRO SUR": 172.323,
-    "CNEL EL ORO": 193.902,
-    "CNEL MILAGRO": 208.055,
-    "CNEL MANABÍ": 347.61,
-    "CNEL GUAYAS LOS RÍOS": 543.233,
-    "E.E. QUITO": 594.959,
-    "CNEL GUAYAQUIL": 1029.119
+    "CNEL BOLÍVAR": 15.055,
+    "E.E. AZOGUES": 16.058,
+    "E.E. RIOBAMBA": 51.699,
+    "E.E. REGIONAL SUR": 72.122,
+    "CNEL SANTA ELENA": 82.62,
+    "CNEL LOS RÍOS": 89.032,
+    "CNEL SUCUMBÍOS": 94.544,
+    "E.E. AMBATO": 98.921,
+    "EMELNORTE": 104.233,
+    "CNEL ESMERALDAS": 107.106,
+    "ELEPCO": 120.023,
+    "CNEL SANTO DOMINGO": 150.765,
+    "E.E. CENTRO SUR": 177.239,
+    "CNEL EL ORO": 202.812,
+    "CNEL MILAGRO": 208.375,
+    "CNEL MANABÍ": 364.9,
+    "CNEL GUAYAS LOS RÍOS": 565.479,
+    "E.E. QUITO": 608.343,
+    "CNEL GUAYAQUIL": 1081.469
    },
    "pie": {
-    "cnel": 2814.832999,
-    "electricas": 1221.559082
+    "cnel": 2962.157511,
+    "electricas": 1248.63723
    },
    "note": null
   },
